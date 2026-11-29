@@ -86,7 +86,7 @@ For the workflow overview and recovery checklist, read the [YouTube transcript R
 ## Example prompts
 
 - "Get the transcript of this TikTok and break down its hook and shot list: <url>"
-- "Break down this ad shot by shot and show where viewers replayed or commented: <url>"
+- "Break down the scenes, spoken hook, offer, and CTA in this public ad video: <url>. Do not infer viewer reactions or campaign performance from the video itself."
 - "Transcribe the last 10 videos on this YouTube channel and summarize the main topics."
 - "Which moments of this YouTube video did viewers react to, and how did the top comments feel about them? <url>"
 - "Give me the round-by-round score timeline of this Valorant match VOD: <url>"
